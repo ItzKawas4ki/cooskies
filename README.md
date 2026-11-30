@@ -1,2 +1,2 @@
-# cooskies
-A remake of Cookie Clicker
+# V 0.1
+Nothing here yet...
